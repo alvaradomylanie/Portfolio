@@ -1,0 +1,22 @@
+/******** Global Styles **********/
+body {
+margin: 30px 30px 30px 30px;
+}
+
+aside {
+    justify: left;
+
+}
+
+nav {
+   float: right;
+}
+
+nav h1 {
+    font-size: 24px;
+}
+
+h1 {
+    color: orange;
+    font-family: Arial;
+}
